@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://grupro.vilanovailageltru.info/sitemap.xml
